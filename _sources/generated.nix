@@ -20,10 +20,10 @@
   };
   man-pages-ja = {
     pname = "man-pages-ja";
-    version = "20261015";
+    version = "20261115";
     src = fetchurl {
-      url = "https://github.com/linux-jm/manual/releases/download/v20261015/man-pages-ja-20261015.tar.gz";
-      sha256 = "sha256-jLfyd4y8hX+v8WhdNxAaeTJf+WnJOWsnze3w5TnXbr4=";
+      url = "https://github.com/linux-jm/manual/releases/download/v20261115/man-pages-ja-20261115.tar.gz";
+      sha256 = "sha256-a+z2Wv4zCPUVbky23/xCEu/tiTY15w8f18I+uGYJKgc=";
     };
   };
   mbusb = {
