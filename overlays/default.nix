@@ -1,4 +1,4 @@
-{ self, inputs, ... }:
+{ self, ... }:
 final: prev:
 # https://wiki.archlinux.org/title/Chromium
 # Mesa 25.0.7: chromium --use-angle=vulkan --enable-features=VaapiIgnoreDriverChecks,Vulkan,DefaultANGLEVulkan,VulkanFromANGLE --disable-features=UseSkiaRenderer
