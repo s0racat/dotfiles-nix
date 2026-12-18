@@ -7,12 +7,12 @@ let
   inherit (flags) chromium_flags electron_flags;
 in
 {
-  unstable = import inputs.nixpkgs-unstable-small {
-    inherit (final) overlays;
-    config.allowUnfree = true;
-    inherit (final.stdenv.hostPlatform) system;
-
-  };
+  # unstable = import inputs.nixpkgs-unstable-small {
+  #   inherit (final) overlays;
+  #   config.allowUnfree = true;
+  #   inherit (final.stdenv.hostPlatform) system;
+  #
+  # };
   chromium = prev.chromium.override { commandLineArgs = chromium_flags; };
   vscode-fhs = (prev.vscode.override { commandLineArgs = electron_flags; }).fhs;
   tmuxPlugins = prev.tmuxPlugins // {

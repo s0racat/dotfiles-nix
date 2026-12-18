@@ -30,7 +30,7 @@
     textlint
     nixd
     man-pages-ja
-    gemini-cli
+    # gemini-cli
     xsel
     distrobox
   ];

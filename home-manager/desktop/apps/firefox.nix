@@ -82,7 +82,7 @@
           # set homepage to about:home
           # "browser.startup.homepage" = "about:home";
           # force enable vaapi
-          "media.ffmpeg.vaapi.enabled" = lib.mkIf pkgs.stdenv.isLinux true;
+          "media.ffmpeg.vaapi.enabled" = lib.mkIf pkgs.stdenv.hostPlatform.isLinux true;
           # disable av1 by default
           "media.av1.enabled" = av1Support;
           # https://wiki.mozilla.org/Media/block-autoplay
