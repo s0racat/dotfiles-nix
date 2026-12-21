@@ -4,7 +4,7 @@ _: {
   boot.loader.efi.canTouchEfiVariables = true;
   boot.consoleLogLevel = 3;
   boot.tmp.useTmpfs = true;
-  boot.initrd.systemd.enable = true;
+  # boot.initrd.systemd.enable = true;
   boot.supportedFilesystems = [ "ntfs" ];
   boot.kernelParams = [
     # fix tofu in systemd boot log
