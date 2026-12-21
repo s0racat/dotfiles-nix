@@ -67,24 +67,53 @@
 
 /* Workspaces */
 #workspaces button {
-  padding-left: 2pt;
-  padding-right: 2pt;
+  padding-left: 5pt;
+  padding-right: 5pt;
   background: @bgcolor;
-  color: @textcolor;
+  color: #d8dee9;
+  border-bottom: 2px solid transparent;
 }
 
-#workspaces button.visible,
-#workspaces button.focused,
-#workspaces button:hover {
+/* Occupied but not focused */
+#workspaces button:not(.focused):not(.visible):not(.empty):not(.urgent) {
+  background: #3b4252;
+  color: #e5e9f0;
+}
+
+/* Empty workspace */
+#workspaces button.empty:not(.urgent) {
+  background: @bgcolor;
+  color: #616e88;
+}
+
+/* Visible on another output */
+#workspaces button.visible:not(.urgent) {
+  background: #4c566a;
+  color: #eceff4;
+}
+
+/* Currently focused workspace */
+#workspaces button.focused:not(.urgent) {
   background: #81a1c1;
-  color: @textcolor;
-  border: 1px solid #e5e9f0;
+  color: #2e3440;
+  border-bottom: 2px solid #88c0d0;
 }
 
+/* Hover */
+#workspaces button:hover:not(.urgent) {
+  background: #5e81ac;
+  color: #eceff4;
+  border-bottom: 2px solid #88c0d0;
+}
+
+/* Urgent - highest priority */
 #workspaces button.urgent {
   background: #bf616a;
+  color: #2e3440;
+  border-bottom: 2px solid #d08770;
 }
 
+/* Window */
 #window {
   margin-right: 35pt;
   margin-left: 35pt;

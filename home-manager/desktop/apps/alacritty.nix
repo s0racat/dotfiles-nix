@@ -47,7 +47,7 @@ in
           mods = "Control";
         }
         {
-          chars = "\\f";
+          chars = "\\u000c";
           key = "L";
           mode = "~Vi|~Search";
           mods = "Control";
