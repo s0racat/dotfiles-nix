@@ -9,11 +9,11 @@ let
 in
 {
   xdg.configFile = {
-    "fcitx5" = {
-      source = ./config;
-      recursive = true;
-      force = true;
-    };
+    # "fcitx5" = {
+    #   source = ./config;
+    #   recursive = true;
+    #   force = true;
+    # };
     "libskk" = {
       source = ./libskk;
       recursive = true;
@@ -34,5 +34,5 @@ in
   #        $src/src/protocol/config.proto \
   #        < ~/.config/mozc/config1.db \
   #        > ~/.mozc.config1.txt
-  xdg.configFile."mozc/config1.db".source = ./config1.db;
+  # xdg.configFile."mozc/config1.db".source = ./config1.db;
 }

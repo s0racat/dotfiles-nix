@@ -71,6 +71,7 @@ in
               "XF86AudioNext" = "exec ${playerctl} next";
               "${modifier}+c" =
                 "exec ${cliphist} list | ${pkgs.fuzzel}/bin/fuzzel -d | ${cliphist} decode | ${pkgs.wl-clipboard}/bin/wl-copy";
+              "Mod1+grave" = "exec fcitx5-remote -t";
             };
 
           modes = lib.mkOptionDefault {
